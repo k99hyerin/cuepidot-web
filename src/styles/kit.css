@@ -1,0 +1,69 @@
+.handcream-hitbox {
+  z-index: 3;
+  position: absolute;
+  left: 17%;
+  top: 10%;
+  width: 9%;
+  height: 18%;
+}
+
+.handcream-hitbox:hover + .handcream {
+  filter: drop-shadow(4px 0px 0px #fff) drop-shadow(-4px 0px 0px #fff)
+    drop-shadow(0px 4px 0px #fff) drop-shadow(0px -4px 0px #fff);
+}
+
+.keyring-hitbox {
+  z-index: 3;
+  position: absolute;
+  left: 54%;
+  top: 71%;
+  width: 15%;
+  height: 22%;
+}
+
+.keyring-hitbox:hover + .keyring {
+  filter: drop-shadow(4px 0px 0px #fff) drop-shadow(-4px 0px 0px #fff)
+    drop-shadow(0px 4px 0px #fff) drop-shadow(0px -4px 0px #fff);
+}
+
+.letter-hitbox {
+  z-index: 3;
+  position: absolute;
+  top: 40%;
+  right: 9%;
+  width: 14%;
+  height: 18%;
+}
+
+.letter-hitbox:hover + .letter {
+  filter: drop-shadow(4px 0px 0px #fff) drop-shadow(-4px 0px 0px #fff)
+    drop-shadow(0px 4px 0px #fff) drop-shadow(0px -4px 0px #fff);
+}
+
+.cardcase-hitbox {
+  z-index: 3;
+  position: absolute;
+  left: 25%;
+  top: 56%;
+  width: 8%;
+  height: 23%;
+}
+
+.cardcase-hitbox:hover + .cardcase {
+  filter: drop-shadow(4px 0px 0px #fff) drop-shadow(-4px 0px 0px #fff)
+    drop-shadow(0px 4px 0px #fff) drop-shadow(0px -4px 0px #fff);
+}
+
+.openkit-hitbox {
+  z-index: 3;
+  position: absolute;
+  left: 40%;
+  top: 0%;
+  width: 31%;
+  height: 55%;
+}
+
+.openkit-hitbox:hover + .openkit {
+  filter: drop-shadow(4px 0px 0px #fff) drop-shadow(-4px 0px 0px #fff)
+    drop-shadow(0px 4px 0px #fff) drop-shadow(0px -4px 0px #fff);
+}

@@ -1,38 +1,162 @@
-.App {
-  text-align: center;
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
 }
 
-.App-logo {
-  height: 40vmin;
+.view {
+  position: absolute;
+  inset: 0;
+
+  opacity: 0;
+  visibility: hidden;
   pointer-events: none;
+
+  transition: opacity 0.4s ease;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.view.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+.desk {
+  position: absolute;
+  z-index: 1;
+  top: -5vh;
+  width: 100vw;
+  height: 110vh;
+}
+
+.item {
+  position: absolute;
+  z-index: 2;
+  top: -5vh;
+  width: 100vw;
+  height: 110vh;
+}
+
+p {
+  z-index: 10;
+  font-style: italic;
+  font-weight: bold;
+  color: #754dac;
+}
+
+.label {
+  width: 12%;
+  position: absolute;
+}
+
+.manual-label {
+  z-index: 4;
+  position: relative;
+  display: none;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  top: 16%;
+  left: -25%;
 }
 
-.App-link {
-  color: #61dafb;
+.manual-hitbox {
+  z-index: 3;
+  position: absolute;
+  left: 17%;
+  top: 25%;
+  width: 16%;
+  height: 10%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.manual-hitbox:hover ~ .manual-label {
+  display: flex;
+}
+
+.manual-hitbox:hover + .manual {
+  filter: drop-shadow(4px 0px 0px #fff) drop-shadow(-4px 0px 0px #fff)
+    drop-shadow(0px 4px 0px #fff) drop-shadow(0px -4px 0px #fff);
+}
+
+.lovekit-label {
+  z-index: 4;
+  position: relative;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  top: 10%;
+  left: 8%;
+}
+
+.lovekit-hitbox:hover ~ .lovekit-label {
+  display: flex;
+}
+
+.lovekit-hitbox {
+  z-index: 3;
+  position: absolute;
+  left: 40%;
+  top: 18%;
+  width: 28%;
+  height: 30%;
+}
+
+.lovekit-hitbox:hover + .lovekit {
+  filter: drop-shadow(4px 0px 0px #fff) drop-shadow(-4px 0px 0px #fff)
+    drop-shadow(0px 4px 0px #fff) drop-shadow(0px -4px 0px #fff);
+}
+
+.book-label {
+  z-index: 4;
+  position: relative;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  top: 48%;
+  right: -26%;
+}
+
+.book-hitbox:hover ~ .book-label {
+  display: flex;
+}
+
+.book-hitbox {
+  z-index: 3;
+  position: absolute;
+  right: 16%;
+  top: 58%;
+  width: 16%;
+  height: 30%;
+}
+
+.book-hitbox:hover + .book {
+  filter: drop-shadow(4px 0px 0px #fff) drop-shadow(-4px 0px 0px #fff)
+    drop-shadow(0px 4px 0px #fff) drop-shadow(0px -4px 0px #fff);
+}
+
+.map-label {
+  z-index: 4;
+  position: relative;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  top: 43%;
+  left: -22%;
+}
+
+.map-hitbox:hover ~ .map-label {
+  display: flex;
+}
+
+.map-hitbox {
+  z-index: 3;
+  position: absolute;
+  left: 6%;
+  top: 52%;
+  width: 35%;
+  height: 30%;
+}
+
+.map-hitbox:hover + .map {
+  filter: drop-shadow(4px 0px 0px #fff) drop-shadow(-4px 0px 0px #fff)
+    drop-shadow(0px 4px 0px #fff) drop-shadow(0px -4px 0px #fff);
 }

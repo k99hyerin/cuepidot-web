@@ -1,0 +1,101 @@
+.intro-container {
+  position: fixed;
+  inset: 0;
+
+  z-index: 9999;
+
+  cursor: pointer;
+
+  background: linear-gradient(to bottom, #f4b7d3 0%, #ffffff 100%);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+
+  transition: transform 0.9s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+/* 화면 위로 사라짐 */
+
+.intro-container.leave {
+  transform: translateY(-100%);
+}
+
+/* 중앙 정렬 */
+
+.intro-content {
+  display: flex;
+  height: 30%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 로고 */
+
+.intro-logo {
+  width: 150px;
+
+  transition: transform 0.2s ease;
+}
+
+/* hover 시 심장 박동 */
+
+.intro-logo:hover {
+  animation: heartbeat 1s infinite;
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+}
+
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+
+  15% {
+    transform: scale(1.1);
+  }
+
+  30% {
+    transform: scale(1);
+  }
+
+  45% {
+    transform: scale(1.14);
+  }
+
+  60% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* 텍스트 */
+
+.intro-enter {
+  margin-top: 16rem;
+
+  font-size: 14px;
+  letter-spacing: 0.2em;
+
+  color: #754dac;
+
+  opacity: 0.8;
+
+  animation: blink 2s infinite;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,140 @@
+.lovemap-container {
+  position: relative;
+
+  width: 100vw;
+  height: 100vh;
+
+  overflow: hidden;
+}
+
+.lovemapbg {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.lovemap-content {
+  position: absolute;
+  inset: 0;
+
+  z-index: 10;
+}
+
+.back-btn {
+  position: absolute;
+
+  top: 2rem;
+  left: 2rem;
+
+  width: 60px;
+
+  border: none;
+  background: transparent;
+
+  cursor: pointer;
+
+  z-index: 100;
+}
+
+.back-btn img {
+  width: 100%;
+}
+
+.sticker-wrapper {
+  position: absolute;
+
+  cursor: pointer;
+}
+
+.heart-sticker {
+  width: 40px;
+
+  transition:
+    transform 0.25s ease,
+    filter 0.25s ease;
+}
+
+.sticker-wrapper:hover .heart-sticker {
+  transform: scale(1.15);
+
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.8));
+}
+
+/* ===== Tooltip ===== */
+
+.story-tooltip {
+  position: fixed;
+
+  z-index: 9999;
+
+  width: 320px;
+
+  padding: 1rem 1.2rem;
+
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.96);
+
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+  pointer-events: none;
+
+  animation: tooltipFade 0.2s ease;
+}
+
+.story-tooltip p {
+  font-family: "Arita Buri KR";
+
+  color: #66473e;
+
+  font-weight: 100;
+
+  font-size: 12px;
+
+  line-height: 1.8;
+
+  margin-bottom: 0.6rem;
+}
+
+.story-tooltip span {
+  font-family: "Arita Buri KR";
+
+  color: #66473e;
+
+  opacity: 0.6;
+
+  font-size: 11px;
+}
+
+@keyframes tooltipFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* 
+.story-tooltip p {
+  font-family: "Arita Buri KR";
+  color: #66473e;
+  font-weight: 100;
+  margin-bottom: 0.8rem;
+
+  font-size: 12px;
+}
+
+.story-tooltip span {
+  font-family: "Arita Buri KR";
+  color: #66473e;
+  font-weight: 100;
+  opacity: 0.6;
+
+  font-size: 0.8rem;
+} */
